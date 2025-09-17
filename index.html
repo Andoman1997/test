@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Всплывающий чат — mock WebSocket</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="chat-popup" role="dialog" aria-label="Всплывающий чат">
+    <img src="close.svg" alt="Закрыть" width="15" height="15" id="closeBtn" class="close-icon">
+    
+    <div class="chat-header" role="banner">
+      <img class="avatar" id="headerAvatar" alt="avatar" src="">
+      <div class="info">
+        <div class="name">Токсикова Ольга</div>
+        <div class="meta">Днепропетровск</div>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+    <div class="chat-input">
+      <div class="input-container">
+        <img class="input-avatar" src="" alt="Мой аватар">
+        <div class="input-area">
+          <textarea id="messageInput" rows="4" placeholder="Введите сообщение..."></textarea>
+          <button id="sendBtn">Отправить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
